@@ -11,10 +11,10 @@ Contributions Welcome!
 
 #### Count
 
-Apps: 147
+Apps: 148
 Games: 39
 
-Total: **186**
+Total: **187**
 
 [Apps](https://github.com/akshaybharwani/data-not-collected-ios-apps#apps)
 - [Developer Tools](https://github.com/akshaybharwani/data-not-collected-ios-apps?tab=readme-ov-file#developer-tools)
@@ -66,6 +66,7 @@ Total: **186**
 ### Food & Drink
 1. Timer Coffee - https://apps.apple.com/in/app/timer-coffee/id6449322787
 2. Coffee Book - https://apps.apple.com/in/app/coffee-book/id1512681263
+3. DinnerHandy: Easy Dinner Ideas - https://apps.apple.com/us/app/dinnerhandy-easy-dinner-ideas/id6826415429
 ### Graphics & Design
 1. Pixel Pals Widget Pet Game - https://apps.apple.com/in/app/pixel-pals-widget-pet-game/id6443919232
 2. Dudel - Draw - https://apps.apple.com/in/app/dudel-draw/id6450056192
